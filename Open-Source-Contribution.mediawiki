@@ -5,6 +5,12 @@
 == Software + Documentation ==
 === Written in Media-Wiki ===
 
+-----------------------------
+
+
+== SunPy ==
+
+
 I have been working with SunPy for the past 1 year where I have contributed as a developer towards building and improving documentation alongside contributing to the development of the software.
 
 I worked on updating the docs for SunPy which was in Sphinx and also some of the documentation for different examples written in ReStructured Text
@@ -12,7 +18,13 @@ I worked on updating the docs for SunPy which was in Sphinx and also some of the
 {|
 | '''Pull Requests'''   ||  '''Corresponding Issues'''     ||       '''Status'''
 |-
-|* [https://github.com/sunpy/sunpy/pull/2455 More Mapcubes Example: ''#2455''] || [https://github.com/sunpy/sunpy/issues/2413 #2413 More examples in the gallery on simple map and mapcube manipulation]  || Merged
+|* [https://github.com/sunpy/sunpy/pull/2339 Finding Local Peaks in Solar Data - Gallery Update ''#2339''] || Example Proposed || Merged
+|-
+|* [https://github.com/sunpy/sunpy/pull/2325 Masking Hot Pixels - Update ''#2325''] || Bug Fix in Example , Documentation || Merged
+|-
+|* [https://github.com/sunpy/sunpy/pull/2319 Brightest pixel location may occur at multiple position ''#2319''] || Enhancement in Example || Merged
+|-
+|* [https://github.com/sunpy/sunpy/pull/2455 More Mapcubes Example: ''#2455''] || [https://github.com/sunpy/sunpy/issues/2413 More examples in the gallery on simple map and mapcube manipulation: ''#2413'']  || Merged
 |-
 |* [https://github.com/sunpy/sunpy/pull/2010 Update dimensions metadata when resampling a map: ''#2010'']   ||  [https://github.com/sunpy/sunpy/issues/1870 #1870 Update dimensions metadata when resampling a map]   || Closed
 |-
@@ -40,3 +52,86 @@ I worked on updating the docs for SunPy which was in Sphinx and also some of the
 |-
 |* [https://github.com/sunpy/sunpy.github.io/pull/65 Update help.html Link updated to matrix #65]   || Issue opened up in matrix channel   || Merged
 |}
+
+
+=== Other contributions === 
+[https://github.com/sunpy/sunpy/pulls?q=is%3Apr+is%3Aclosed+author%3Aprateekiiest SunPy software],[https://github.com/sunpy/sunpy.org/pulls?q=is%3Apr+author%3Aprateekiiest+is%3Aclosed SunPy website]
+
+------------------------
+
+== Apache Open Climate WorkBench ==
+
+I have been working with the Apache OCW project recently , working on both software and documentation.
+
+=== Some of my open source contributions in Apache OCW ===
+
+{|
+| '''Pull Requests'''   ||        '''Status'''
+|-
+|* [https://github.com/apache/climate/pull/512 CLIMATE - 950 Convert Readme.md to reStructured Text #512] || Merged
+|-
+|* [https://github.com/apache/climate/pull/515 Add lxml for travis fix #515] || Merged 
+|-
+|* [https://github.com/apache/climate/pull/513 CLIMATE - 957 Include Absolute Biasing under Metrics #513] || Open
+|-
+|* [https://github.com/apache/climate/pull/506 CLIMATE - 803 Initial Stucture for Handling mask for non-maskedd arrays #506] || Open
+|}
+
+== FOSSASIA ==
+
+I have been working on the SUSI project under FOSSASIA which is an open source artificial intelligence chatbot as an alternative to Google Assistant, Amazon Alexa.
+=== Some of my contributions to FOSSASIA ===
+{|
+| '''Pull Requests'''   ||        '''Status'''
+|-
+|* [https://github.com/fossasia/susi_linux/pull/205 Documentation for auto skills #205] || Merged
+|-
+|* [https://github.com/fossasia/susi_linux/pull/228 Use either of the hotword engine when one is not properly installed #228] || Merged
+|-
+|* [https://github.com/fossasia/susi_linux/pull/250 Fix path for resource file under snowboy #262] || Merged
+|-
+|* [https://github.com/fossasia/susi_linux/pull/250 Using subprocess instead of os.system #250] || Merged
+|-
+|* [https://github.com/fossasia/susi_linux/pull/286 Update the media_daemon workflow svg #286] || Merged
+|-
+|}
+
+=== Other contributions === 
+[https://github.com/fossasia/susi_server/pulls?q=is%3Apr+author%3Aprateekiiest+is%3Aclosed SUSI Server],  [https://github.com/fossasia/susi_linux/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3Aprateekiiest SUSI Smart Speaker]
+
+
+== Other Notable Open Source Work ==
+
+Apart from this I have worked with [https://github.com/vorburger Michael Vorburgher] on his project ''opendaylight-bot''.
+My contributions - [https://github.com/vorburger/opendaylight-bot/pulls/prateekiiest ODL-Bot].
+
+I have also worked with updating documentation for different open source projects like here
+[https://github.com/MrBlaise/learnpython/pulls?q=is%3Apr+author%3Aprateekiiest+is%3Aclosed LearnPython] and
+[https://github.com/codeIIEST/Algorithms/pulls?q=is%3Apr+author%3Aprateekiiest+is%3Aclosed CodeIIEST Algorithms]
+
+Some Documentation PRs - [https://github.com/codeIIEST/Algorithms/pull/10 Create READMEDijkstra.md #3], [https://github.com/codeIIEST/Algorithms/pull/10 Update README.md #10].
+
+
+== Some of my own open source projects ==
+
+* [https://github.com/prateekiiest/Code-Sleep-Python/blob/master/README.md Code-Sleep-Python]
+* [https://github.com/prateekiiest/Shellix Shellix]
+* [https://github.com/prateekiiest/titanic_survival_exploration Titanic Survival Exploration]
+* [https://github.com/prateekiiest/boston_housing Boston Housing]
+
+----------------------
+
+
+You can find details about all my open source work here - [https://github.com/prateekiiest prateekiiest]
+
+
+--------------------------
+
+
+== My Contribution Chart == 
+
+
+[[https://github.com/prateekiiest/Resume/blob/master/contributions%20(2).png]]
+
+
+
