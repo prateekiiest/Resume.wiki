@@ -131,7 +131,7 @@ You can find details about all my open source work here - [https://github.com/pr
 == My Contribution Chart == 
 
 
-[[https://github.com/prateekiiest/Resume/blob/master/contributions%20(2).png]]
+[[https://raw.githubusercontent.com/prateekiiest/Resume/master/contributions%20(3).png]]
 
 
 
